@@ -9,3 +9,5 @@ Git remote heroku added
 
 
 http://railsgirls.jp/heroku/
+
+http://salty-chamber-2415.herokuapp.com/api/performances
