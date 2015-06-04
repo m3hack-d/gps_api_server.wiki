@@ -1,5 +1,13 @@
 Welcome to the gps_api_server wiki!
 
+## This App
+
+* Rails 4.2.1
+* Ruby 2.2.2
+* development: Mysql
+* Production: PostgreSQL
+* Rspec & Capybara
+
 ## Heroku
 
 API TEST URL
