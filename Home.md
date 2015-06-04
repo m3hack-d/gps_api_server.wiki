@@ -1,8 +1,13 @@
 Welcome to the gps_api_server wiki!
 
+## Heroku
+
 API TEST URL
 
 http://salty-chamber-2415.herokuapp.com/api/performances
+
+[Heroku Toolbelt](https://devcenter.heroku.com/articles/getting-started-with-ruby#set-up)
+をインストール
 
 heroku
 
