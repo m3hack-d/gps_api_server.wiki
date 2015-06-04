@@ -60,4 +60,21 @@ $ heroku restart
 参照
 [http://railsgirls.jp/heroku/](http://railsgirls.jp/heroku/)
 
+## Config Send Mail
 
+[SendGrid](https://addons.heroku.com/sendgrid)へ登録する
+
+(Freeでもカード情報と住所が必要)
+
+config/environments/production.rb
+```
+ActionMailer::Base.smtp_settings = {
+  :address        => 'smtp.sendgrid.net',
+  :port           => '587',
+  :authentication => :plain,
+  :user_name      => ENV['SENDGRID_USERNAME'],
+  :password       => ENV['SENDGRID_PASSWORD'],
+  :domain         => 'heroku.com',
+  :enable_starttls_auto => true
+}
+```
