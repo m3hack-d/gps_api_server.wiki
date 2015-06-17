@@ -4,9 +4,9 @@ Welcome to the gps_api_server wiki!
 
 * Rails 4.2.1
 * Ruby 2.2.2
-* development: Mysql
-* Production: PostgreSQL
-* Rspec & Capybara
+* development: Mysql（未使用）
+* Production: PostgreSQL（未使用）
+* Rspec & Capybara（未実装・・・）
 
 ## Heroku
 
