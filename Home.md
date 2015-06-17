@@ -86,3 +86,21 @@ ActionMailer::Base.smtp_settings = {
   :enable_starttls_auto => true
 }
 ```
+
+## Voice Text Api
+[[https://cloud.voicetext.jp/webapi]]
+
+音声用のファイルを出力してくれます。（漢字、英語、数字読めました）
+
+app/services/voice_generator.rb
+```
+@voice = VoiceTextAPI.new('キー')
+speaker = SPEAKER[rand(3)]
+emolevel =  text.match(/[!！]/) ? 2 : 1
+emotion = distinguish_emotion(text)
+wav = @voice.tts(text, speaker, emotion: emotion, emotion_level: emolevel)
+```
+
+* emotion　感情カテゴリ（happiness 喜、anger 怒、sadness 悲を選べます。）
+* emotion_level　感情レベルの指定。1〜4を指定できます
+* speaker 話者名です。声の質が違います。
