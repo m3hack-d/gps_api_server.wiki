@@ -104,3 +104,21 @@ wav = @voice.tts(text, speaker, emotion: emotion, emotion_level: emolevel)
 * emotion　感情カテゴリ（happiness 喜、anger 怒、sadness 悲を選べます。）
 * emotion_level　感情レベルの指定。1〜4を指定できます
 * speaker 話者名です。声の質が違います。
+
+## Twitter
+https://rubygems.org/gems/twitter
+
+ツイッターを操作してくれます。
+
+app/services/twitter_generator.rb
+```
+@twcli = Twitter::REST::Client.new do |config|
+  config.consumer_key = CONSUMER_KEY
+  config.consumer_secret = SONSUMER_SECRET
+  config.access_token = ACCESS_TOKEN
+  config.access_token_secret = ACCESS_TOKEN_SECRET
+end
+@twcli.update(@message) #書き込み
+twcli.home_timeline({"count"=>num}).map{|tweet| tweet.text } # タイムライン読み込み
+```
+10ツイート以内で同じ言葉をツイートできないようです。スパム対策？
